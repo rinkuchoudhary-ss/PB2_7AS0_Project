@@ -1,0 +1,43 @@
+2026-12-22 06:15:28,747 - INFO - Run log → ../../../Urgent_project/Project6/silicodock/output_cocr/dock_20261222_061528.log.txt
+2026-12-22 06:15:28,748 - INFO - Output directory: /mnt/c/Users/ADMIN/Desktop/SilicoScientia/AI_Docking_tool/RigiDiff/src_v8/../../../Urgent_project/Project6/silicodock/output_cocr
+2026-12-22 06:15:29,981 - INFO - Compute device: cuda  (torch threads=10)
+2026-12-22 06:15:30,017 - INFO - Loading diffusion model …
+2026-12-22 06:15:31,142 - INFO - v8 pose model loaded: ../models_v8_full/posenet_v8.pt  (epoch 27)
+2026-12-22 06:15:31,144 - INFO - Model ready.
+2026-12-22 06:15:31,199 - INFO - protein_cleaner: no hetero groups to strip in 7AS0_cleaned.pdb — already protein-only.
+2026-12-22 06:15:31,246 - INFO - protein_cleaner: cleaned receptor written -> ../../../Urgent_project/Project6/silicodock/output_cocr/7AS0_cleaned_clean.pdb
+2026-12-22 06:15:31,311 - INFO - Protein: ../../../Urgent_project/Project6/7AS0_cleaned.pdb  (cleaned -> ../../../Urgent_project/Project6/silicodock/output_cocr/7AS0_cleaned_clean.pdb)  (1248 atoms)
+2026-12-22 06:15:31,312 - INFO - Grid   : [-2.68 10.73 -1.55]  |  pocket: 463 atoms (r=15.0 Å)  element distribution: C=299, N=81, O=80, S=3
+2026-12-22 06:15:31,326 - INFO - Input: single ligand file — 21G_ideal.sdf
+2026-12-22 06:15:31,328 - INFO - 
+Docking 1 ligand(s) from single file '21G_ideal.sdf':
+2026-12-22 06:15:31,330 - INFO -   21G_ideal.sdf
+2026-12-22 06:15:31,341 - INFO - 
+============================================================
+2026-12-22 06:15:31,342 - INFO - Docking: 21G_ideal.sdf
+2026-12-22 06:15:31,343 - INFO - Out dir: ../../../Urgent_project/Project6/silicodock/output_cocr
+2026-12-22 06:15:31,344 - INFO - ============================================================
+2026-12-22 06:15:31,384 - INFO - Auto-pocket: radius=16.2 Å  →  536 pocket atoms
+2026-12-22 06:15:31,385 - INFO - Ligand size: 48 atoms, reach=8.2 Å, Rg=4.4 Å  →  max_com_shift=6.2 Å (auto), max_grid_dist=7.2 Å (auto)
+2026-12-22 06:15:31,732 - INFO - v8 pose model attached (536 pocket atoms, 16 flow steps)
+2026-12-22 06:15:31,733 - INFO - Sampling mode: FLEXIBLE LIGAND on cuda: 4 rotatable bond(s); 64 trajectories per round, 200 refinement steps, at most 3 round(s)
+2026-12-22 06:15:31,742 - INFO -   Sampling batch of 9 pose(s) (0/9 passing so far) …
+2026-12-22 06:15:34,666 - INFO -     Pose 01 SAVED -> pose_01.sdf — min_prot_dist=1.967 A  grid_dist=1.59 A  buried=0.94  clashes=0  tight=1  internal_dev=1.0021 A  [3s]
+2026-12-22 06:15:34,676 - INFO -     Pose 02 SAVED -> pose_02.sdf — min_prot_dist=1.822 A  grid_dist=1.03 A  buried=0.90  clashes=0  tight=3  internal_dev=0.5207 A  [3s]
+2026-12-22 06:15:34,685 - INFO -     Pose 03 SAVED -> pose_03.sdf — min_prot_dist=2.128 A  grid_dist=1.07 A  buried=0.88  clashes=0  tight=4  internal_dev=0.1150 A  [3s]
+2026-12-22 06:15:34,695 - INFO -     Pose 04 SAVED -> pose_04.sdf — min_prot_dist=1.976 A  grid_dist=2.84 A  buried=0.92  clashes=0  tight=1  internal_dev=0.6038 A  [3s]
+2026-12-22 06:15:34,703 - INFO -     Pose 05 SAVED -> pose_05.sdf — min_prot_dist=2.108 A  grid_dist=2.83 A  buried=0.85  clashes=0  tight=1  internal_dev=0.4962 A  [3s]
+2026-12-22 06:15:34,712 - INFO -     Pose 06 SAVED -> pose_06.sdf — min_prot_dist=2.027 A  grid_dist=1.50 A  buried=0.83  clashes=0  tight=0  internal_dev=0.9811 A  [3s]
+2026-12-22 06:15:34,722 - INFO -     Pose 07 SAVED -> pose_07.sdf — min_prot_dist=1.953 A  grid_dist=1.23 A  buried=0.83  clashes=0  tight=1  internal_dev=0.8936 A  [3s]
+2026-12-22 06:15:34,733 - INFO -     Pose 08 SAVED -> pose_08.sdf — min_prot_dist=2.122 A  grid_dist=2.11 A  buried=0.83  clashes=0  tight=0  internal_dev=0.2575 A  [3s]
+2026-12-22 06:15:34,744 - INFO -     Pose 09 SAVED -> pose_09.sdf — min_prot_dist=2.056 A  grid_dist=3.95 A  buried=0.83  clashes=0  tight=2  internal_dev=0.7728 A  [3s]
+2026-12-22 06:15:34,745 - INFO - Round finished: 64 trajectory(ies) refined, 9/9 accepted.
+2026-12-22 06:15:34,749 - INFO - Sampling complete in 3.0s  |  9/9 pose(s) returned  |  9 sampled  |  9 passing >= 1.80 A, 0 flagged  |  mean burial 0.87
+2026-12-22 06:15:34,750 - INFO - Saved 9 pose(s) → ../../../Urgent_project/Project6/silicodock/output_cocr
+2026-12-22 06:15:34,758 - INFO - Clash-free policy: 1/1 ligand(s) received all 9 pose(s); 0 received fewer (listed in incomplete_ligands.csv).
+2026-12-22 06:15:34,760 - INFO - 
+============================================================
+2026-12-22 06:15:34,761 - INFO - Done in 6.0s  |  source: single file '21G_ideal.sdf'
+2026-12-22 06:15:34,763 - INFO - Total poses generated: 9
+2026-12-22 06:15:34,764 - INFO -   21G_ideal.sdf                               9 pose(s)       → ../../../Urgent_project/Project6/silicodock/output_cocr
+2026-12-22 06:15:34,765 - INFO - ============================================================

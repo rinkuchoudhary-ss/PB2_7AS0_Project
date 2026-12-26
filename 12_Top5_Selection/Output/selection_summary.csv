@@ -1,0 +1,7 @@
+Selection,Ligand,Note,SilicoDock_top1,Pose,N_poses,CHEMPLP,LigandLock_kcal_per_mol,PharmacoNet,SilicoTox,Consensus_rank,Ligand_atoms,SMILES
+cocr,21G,21G co-crystal reference,5.820480,pose_06.sdf,9,,-10.0,264.333,,,48,
+01,PG18547,MD candidate,5.932887,pose_05.sdf,9,-100.311,-10.1,266.6511283516884,Low concern,2,49,Cn1c(=O)c2ccccc2n(C2CC(=O)N(Cc3c[nH]cn3)c3ccccc32)c1=O
+03,PG20824,MD candidate,5.881848,pose_02.sdf,9,-97.990,-9.8,300.6216229721904,Low concern,14,45,Cc1[nH]c(=N)[nH]c1CN1C(=O)C(c2ccccc2)c2cc(C(F)(F)F)ccc21
+10,PG1529,MD candidate,5.812757,pose_04.sdf,9,-97.969,-9.8,272.8807452917099,Low concern,13,50,CS(=O)(=O)CC1=Nc2ccccc2N(Cc2nc3ccccc3[nH]2)c2ccccc21
+16,PG26660,MD candidate,5.689521,pose_08.sdf,9,-104.035,-9.7,282.6154898047447,Low concern,5,46,CCCC(=O)N=c1c2ccccc2n(Cc2c[nH]cn2)c2ccc(Cl)cc12
+17,PG30405,MD candidate,5.646831,pose_07.sdf,9,-97.912,-9.7,283.01307359933855,Low concern,15,46,CCn1c(=O)c2c(c3ccccc31)C(=O)N(c1n[nH]c(=N)s1)C2c1ccccc1

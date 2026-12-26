@@ -1,0 +1,18 @@
+# GROMACS backup files
+\#*\#
+
+# Archives unpacked in place - the archive is what is tracked
+**/ants_docking_files_*/
+**/ligand_lock_files_*/
+**/plip_*/
+
+# OS and editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+*~
+__pycache__/
+*.pyc
+
+# Python scripts are not published with this package
+*.py

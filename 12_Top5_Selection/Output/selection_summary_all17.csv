@@ -1,0 +1,19 @@
+Selection,Ligand,Note,SilicoDock_top1,Pose,N_poses,CHEMPLP,LigandLock_kcal_per_mol,PharmacoNet,SilicoTox,Consensus_rank,Ligand_atoms,SMILES
+cocr,21G,21G co-crystal reference,5.820480,pose_06.sdf,9,,-10.0,264.333,,,48,
+01,PG18547,candidate,5.932887,pose_05.sdf,9,-100.311,-10.1,266.6511283516884,Low concern,2,49,Cn1c(=O)c2ccccc2n(C2CC(=O)N(Cc3c[nH]cn3)c3ccccc32)c1=O
+02,PG25174,candidate,5.930644,pose_01.sdf,9,-103.249,-9.8,285.0008116811514,Low concern,3,53,O=c1c2c(nc3n1CCN3Cc1c[nH]cn1)Nc1ccccc1C2Cc1ccccc1
+03,PG20824,candidate,5.881848,pose_02.sdf,9,-97.990,-9.8,300.6216229721904,Low concern,14,45,Cc1[nH]c(=N)[nH]c1CN1C(=O)C(c2ccccc2)c2cc(C(F)(F)F)ccc21
+04,PG985,candidate,5.862524,pose_04.sdf,9,-105.014,-9.7,307.6458387613296,Low concern,6,44,Cn1c(=N)c2c(=O)n(Cc3c[nH]cn3)c3ccccc3c2n(CC(F)(F)F)c1=O
+05,PG350,candidate,5.858903,pose_05.sdf,9,-100.349,-9.7,339.21339559555054,Low concern,9,53,CCCn1c2c(c(=O)n(C)c1=O)C(=O)N(Cc1cn(C)c(=N)[nH]1)c1ccccc1N2
+06,PG9821,candidate,5.844720,pose_09.sdf,9,-97.641,-9.7,359.90292948931454,Low concern,16,44,Cn1c(=O)c(C#N)c2n(c1=O)-c1ccccc1C(Cc1nc(N)[nH]c1C(F)(F)F)N2
+07,PG1573,candidate,5.834479,pose_04.sdf,9,-101.687,-9.5,300.338898858428,Low concern,11,64,O=C(CC1CCCCC1)N=c1cc(CN2CCC(c3n[nH]c(C(F)(F)F)n3)C2)[nH]c2ccccc12
+08,PG9387,candidate,5.816958,pose_04.sdf,9,-99.134,-10.0,313.1522966146469,Low concern,7,51,CCc1c2n(c(=O)n(C)c1=O)CN(Cc1[nH]c(=N)[nH]c1C(F)(F)F)c1ccccc1N2
+09,PG17619,candidate,5.815390,pose_02.sdf,9,-100.882,-9.5,294.7958454400301,Low concern,12,48,CCOC(=O)c1[nH]c2ccccc2c1CN1C(=O)C(C)C(=O)c2ccccc21
+10,PG1529,candidate,5.812757,pose_04.sdf,9,-97.969,-9.8,272.8807452917099,Low concern,13,50,CS(=O)(=O)CC1=Nc2ccccc2N(Cc2nc3ccccc3[nH]2)c2ccccc21
+11,PG30415,candidate,5.807718,pose_03.sdf,9,-99.448,-10.3,264.645667052269,Low concern,4,50,O=C1CC(c2ccccc2)=C2Nc3c(c(=O)[nH]c4ccccc34)C(c3ccccc3)N12
+12,PG11779,candidate,5.801082,pose_06.sdf,9,-102.447,-10.3,314.67991184592245,Low concern,1,45,N=c1[nH]c(CN2C(=O)C(c3ccccc3)c3cc(C(F)(F)F)ccc32)c(C(F)(F)F)[nH]1
+13,PG9606,candidate,5.783388,pose_06.sdf,9,-97.946,-9.5,267.4392349123955,Low concern,17,49,CCc1c(C)c2c(=O)n(Cc3nc[nH]c3C)c3ccccc3c2n(C)c1=O
+14,PG18275,candidate,5.751240,pose_01.sdf,9,-98.876,-10.0,275.3332948740572,Low concern,8,43,Cc1ccc(Cc2nc(=O)n(Cc3n[nH]c(=N)o3)c3ccccc23)cc1
+15,PG22750,candidate,5.726017,pose_06.sdf,9,-97.473,-10.3,280.4041011810303,Low concern,10,50,Cc1[nH]cnc1Cn1c(=O)c2c(c3ccc(F)cc31)Nc1ccccc1C2(C)C
+16,PG26660,candidate,5.689521,pose_08.sdf,9,-104.035,-9.7,282.6154898047447,Low concern,5,46,CCCC(=O)N=c1c2ccccc2n(Cc2c[nH]cn2)c2ccc(Cl)cc12
+17,PG30405,candidate,5.646831,pose_07.sdf,9,-97.912,-9.7,283.01307359933855,Low concern,15,46,CCn1c(=O)c2c(c3ccccc31)C(=O)N(c1n[nH]c(=N)s1)C2c1ccccc1

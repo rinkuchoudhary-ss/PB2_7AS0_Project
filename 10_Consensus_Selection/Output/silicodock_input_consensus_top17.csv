@@ -1,0 +1,18 @@
+consensus_rank,Name,antdock_chemplp,antdock_rank,ligandlock_affinity_kcal_mol,ligandlock_rank,rank_sum,antdock_pose_entry,pharmaconet_score,pharmaconet_rank,silicotox_prediction,toxicity_score,MW,LogP,HBD,HBA,TPSA,rotatable_bonds,SA_score,SMILES
+1,PG11779,-102.447,18,-10.3,5,23,PG11779_entry_00085_conf_01,314.67991184592245,272,Low concern,0.1053,440.35,4.54,3,2,75.74,3,3.55,N=c1[nH]c(CN2C(=O)C(c3ccccc3)c3cc(C(F)(F)F)ccc32)c(C(F)(F)F)[nH]1
+2,PG18547,-100.311,41,-10.1,15,56,PG18547_entry_00133_conf_01,266.6511283516884,1065,Low concern,0.0842,401.43,1.95,1,4,92.99,3,3.26,Cn1c(=O)c2ccccc2n(C2CC(=O)N(Cc3c[nH]cn3)c3ccccc32)c1=O
+3,PG25174,-103.249,15,-9.8,42,57,PG25174_entry_00089_conf_01,285.0008116811514,648,Low concern,0.15,410.48,3.42,2,5,78.84,4,3.54,O=c1c2c(nc3n1CCN3Cc1c[nH]cn1)Nc1ccccc1C2Cc1ccccc1
+4,PG30415,-99.448,49,-10.3,10,59,PG30415_entry_00179_conf_01,264.645667052269,1111,Low concern,0.2231,405.46,4.64,2,3,65.2,2,3.12,O=C1CC(c2ccccc2)=C2Nc3c(c(=O)[nH]c4ccccc34)C(c3ccccc3)N12
+5,PG26660,-104.035,11,-9.7,54,65,PG26660_entry_00130_conf_01,282.6154898047447,689,Low concern,0.2231,378.86,4.45,1,2,63.04,4,2.92,CCCC(=O)N=c1c2ccccc2n(Cc2c[nH]cn2)c2ccc(Cl)cc12
+6,PG985,-105.014,5,-9.7,60,65,PG985_entry_00156_conf_01,307.6458387613296,343,Low concern,0.2231,404.35,1.47,2,4,101.46,3,3.24,Cn1c(=N)c2c(=O)n(Cc3c[nH]cn3)c3ccccc3c2n(CC(F)(F)F)c1=O
+7,PG9387,-99.134,56,-10.0,29,85,PG9387_entry_00099_conf_01,313.1522966146469,286,Low concern,0.2231,435.41,1.99,4,5,114.7,3,3.65,CCc1c2n(c(=O)n(C)c1=O)CN(Cc1[nH]c(=N)[nH]c1C(F)(F)F)c1ccccc1N2
+8,PG18275,-98.876,63,-10.0,26,89,PG18275_entry_00123_conf_01,275.3332948740572,869,Low concern,0.0842,347.38,2.14,2,5,100.56,4,2.82,Cc1ccc(Cc2nc(=O)n(Cc3n[nH]c(=N)o3)c3ccccc23)cc1
+9,PG350,-100.349,39,-9.7,57,96,PG350_entry_00131_conf_01,339.21339559555054,132,Low concern,0.2231,409.45,1.01,3,5,120.91,4,3.32,CCCn1c2c(c(=O)n(C)c1=O)C(=O)N(Cc1cn(C)c(=N)[nH]1)c1ccccc1N2
+10,PG22750,-97.473,96,-10.3,8,104,PG22750_entry_00183_conf_01,280.4041011810303,743,Low concern,0.0833,388.45,4.6,2,3,62.71,2,2.93,Cc1[nH]cnc1Cn1c(=O)c2c(c3ccc(F)cc31)Nc1ccccc1C2(C)C
+11,PG1573,-101.687,28,-9.5,78,106,PG1573_entry_00055_conf_01,300.338898858428,428,Low concern,0.2231,486.54,4.69,2,4,90.03,5,3.67,O=C(CC1CCCCC1)N=c1cc(CN2CCC(c3n[nH]c(C(F)(F)F)n3)C2)[nH]c2ccccc12
+12,PG17619,-100.882,34,-9.5,80,114,PG17619_entry_00127_conf_01,294.7958454400301,500,Low concern,0.1053,376.41,3.71,1,4,79.47,4,2.9,CCOC(=O)c1[nH]c2ccccc2c1CN1C(=O)C(C)C(=O)c2ccccc21
+13,PG1529,-97.969,83,-9.8,37,120,PG1529_entry_00171_conf_01,272.8807452917099,917,Low concern,0.0842,416.51,4.38,1,5,78.42,4,2.64,CS(=O)(=O)CC1=Nc2ccccc2N(Cc2nc3ccccc3[nH]2)c2ccccc21
+14,PG20824,-97.990,81,-9.8,39,120,PG20824_entry_00050_conf_01,300.6216229721904,423,Low concern,0.0833,386.38,3.83,3,2,75.74,3,3.43,Cc1[nH]c(=N)[nH]c1CN1C(=O)C(c2ccccc2)c2cc(C(F)(F)F)ccc21
+15,PG30405,-97.912,86,-9.7,55,141,PG30405_entry_00122_conf_01,283.01307359933855,681,Low concern,0.2462,403.47,3.04,2,5,94.84,3,3.35,CCn1c(=O)c2c(c3ccccc31)C(=O)N(c1n[nH]c(=N)s1)C2c1ccccc1
+16,PG9821,-97.641,91,-9.7,59,150,PG9821_entry_00068_conf_01,359.90292948931454,69,Low concern,0.2231,417.35,1.44,3,6,134.52,2,3.9,Cn1c(=O)c(C#N)c2n(c1=O)-c1ccccc1C(Cc1nc(N)[nH]c1C(F)(F)F)N2
+17,PG9606,-97.946,85,-9.5,98,183,PG9606_entry_00110_conf_01,267.4392349123955,1042,Low concern,0.0294,362.43,2.8,1,3,72.68,3,2.78,CCc1c(C)c2c(=O)n(Cc3nc[nH]c3C)c3ccccc3c2n(C)c1=O

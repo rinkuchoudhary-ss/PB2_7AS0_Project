@@ -1,0 +1,2 @@
+File name,Dataset,Orig num actives,Num actives,Num generated mols,Num unique gen mols,AUC ROC - 1NN,AUC ROC - RF,DOE score,LADS score,Doppelganger score mean,Doppelganger score max
+decoys_pb2.smi,dude,83,83,8300,8257,0.6175585676037482,0.7655739625167337,0.15578454006431783,0.3479200738247841,0.20476121293712754,0.3939393939393939

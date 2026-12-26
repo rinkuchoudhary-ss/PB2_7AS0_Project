@@ -1,0 +1,24 @@
+Project 6 - PharmacoNet screen, co-crystal threshold
+model:      7as0_cocr_model.pm  (19 nodes, 190 edges)
+library:    silicotox_pgmg_core6_low_concern.smi
+scored:     8880 of 8895 (15 failed srETKDGv3 embedding)
+threshold:  264.333  = cocrystal 21G (ETKDG, 10 conformers)
+kept:       1119 (12.60%)
+
+score of kept set:  min 264.348  median 290.737  max 545.137
+
+reference scores (same model):
+  21G deposited crystal pose      423.433
+  21G ETKDG 10 conformers         264.333   <- threshold
+  83 known actives  max           430.437
+  83 known actives  p75           316.065
+  83 known actives  median        268.946
+  83 known actives  min            53.805
+
+  MW               min   265.31  med   379.40  max   490.49
+  LogP             min    -0.47  med     3.35  max     4.99
+  TPSA             min    29.10  med    83.36  max   136.02
+  Toxicity score   min     0.00  med     0.11  max     0.25
+  SA score         min     1.86  med     2.96  max     5.13
+
+acid / tetrazole bearing in kept set: 0

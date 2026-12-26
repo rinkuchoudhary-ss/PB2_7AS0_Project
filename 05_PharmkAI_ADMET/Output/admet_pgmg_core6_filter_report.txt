@@ -1,0 +1,40 @@
+Project 6 - ADMET filter on PGMG core6 library
+source: admet_pgmg_core6.csv   rows: 32460
+
+Each criterion applied on its own (pass count / % of 32460):
+  MW <= 500                    29733   91.60%
+  logP <= 5                    27625   85.10%
+  HBA <= 10                    32458   99.99%
+  HBD <= 5                     32011   98.62%
+  Lipinski <= 5                32460  100.00%
+  QED >= 0.5                   16402   50.53%
+  TPSA <= 140                  31010   95.53%
+  AMES <= 0.4                  29622   91.26%
+  Bioavailability >= 0.7       18546   57.13%
+  Carcinogenicity <= 0.5       32459  100.00%
+  HIA >= 0.9                   31666   97.55%
+
+Cumulative, applied in order:
+  MW <= 500                    32460 ->   29733   (-2727)
+  logP <= 5                    29733 ->   26029   (-3704)
+  HBA <= 10                    26029 ->   26028   (-1)
+  HBD <= 5                     26028 ->   25669   (-359)
+  Lipinski <= 5                25669 ->   25669   (-0)
+  QED >= 0.5                   25669 ->   15625   (-10044)
+  TPSA <= 140                  15625 ->   15560   (-65)
+  AMES <= 0.4                  15560 ->   14426   (-1134)
+  Bioavailability >= 0.7       14426 ->    9920   (-4506)
+  Carcinogenicity <= 0.5        9920 ->    9920   (-0)
+  HIA >= 0.9                    9920 ->    9896   (-24)
+
+PASSING ALL CRITERIA: 9896 of 32460 (30.49%)
+
+Property ranges of the survivors:
+  molecular_weight       min  176.175  med  378.436  max  499.493
+  logP                   min   -1.742  med    2.974  max    5.000
+  QED                    min    0.500  med    0.627  max    0.946
+  tpsa                   min    0.000  med   85.450  max  139.980
+  AMES                   min    0.004  med    0.126  max    0.400
+  Bioavailability_Ma     min    0.700  med    0.823  max    0.976
+  Carcinogens_Lagunin    min    0.030  med    0.140  max    0.428
+  HIA_Hou                min    0.901  med    1.000  max    1.000
